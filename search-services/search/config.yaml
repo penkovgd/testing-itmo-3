@@ -1,0 +1,5 @@
+log_level: DEBUG
+search_address: localhost:28083
+words_address: localhost:28081
+db_address: postgres://postgres:password@localhost:5432/postgres
+index_ttl: 20s
